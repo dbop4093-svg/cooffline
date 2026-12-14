@@ -1,0 +1,2286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>VANGUARD FORWARD CERTAINTY — KM 5D DOCTRINE (OFFLINE AUDIO EDITION)</title>
+  <style>
+    :root {
+      --bg-base: #070c14;
+      --bg-surface: #0d1522;
+      --bg-card: #121c2d;
+      --bg-elevated: #19263c;
+      --bg-input: #060a11;
+      --border-subtle: #22324d;
+      --border-strong: #33486b;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --emerald: #10b981;
+      --emerald-glow: rgba(16, 185, 129, 0.2);
+      --cyan: #06b6d4;
+      --cyan-glow: rgba(6, 182, 212, 0.2);
+      --amber: #f59e0b;
+      --amber-glow: rgba(245, 158, 11, 0.2);
+      --violet: #8b5cf6;
+      --violet-glow: rgba(139, 92, 246, 0.22);
+      --crimson: #ef4444;
+      --crimson-glow: rgba(239, 68, 68, 0.25);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      line-height: 1.45;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ========================================================================
+       STICKY DARK TACTICAL TOP HEADER
+       ======================================================================== */
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: linear-gradient(135deg, #09111e 0%, #111c30 55%, #191224 100%);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.45);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.65);
+      padding: 10px 14px;
+    }
+
+    .header-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-emblem {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.28), rgba(6, 182, 212, 0.24));
+      border: 1px solid rgba(16, 185, 129, 0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6ee7b7;
+      box-shadow: 0 0 16px rgba(16, 185, 129, 0.3);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1.02rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      background: linear-gradient(90deg, #f8fafc 0%, #6ee7b7 55%, #67e8f9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-family: var(--font-mono);
+      color: #6ee7b7;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 2px;
+      flex-wrap: wrap;
+    }
+
+    .offline-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 9px var(--emerald);
+      animation: pulseDot 1.6s infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .clock-pill {
+      background: var(--bg-input);
+      border: 1px solid rgba(6, 182, 212, 0.45);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: #67e8f9;
+    }
+
+    .hdr-btn {
+      padding: 7px 10px;
+      border-radius: 10px;
+      font-size: 0.73rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease;
+    }
+    .hdr-btn:active { transform: scale(0.96); }
+    .hdr-airgap { background: var(--emerald-glow); border-color: rgba(16, 185, 129, 0.55); color: #6ee7b7; }
+    .hdr-cover { background: var(--cyan-glow); border-color: rgba(6, 182, 212, 0.5); color: #67e8f9; }
+    .hdr-pin { background: var(--amber-glow); border-color: rgba(245, 158, 11, 0.55); color: #fcd34d; }
+
+    /* ========================================================================
+       5-TAB NAVIGATION BAR
+       ======================================================================== */
+    .tab-bar {
+      position: sticky;
+      top: 63px;
+      z-index: 50;
+      background: rgba(13, 21, 34, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 8px 12px;
+    }
+
+    .tab-bar-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tab-bar-inner::-webkit-scrollbar { display: none; }
+
+    .nav-tab {
+      flex: 1 0 auto;
+      padding: 9px 13px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.77rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .nav-tab:hover { color: var(--text-primary); border-color: var(--border-strong); }
+    .nav-tab.active {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.25), rgba(6, 182, 212, 0.22));
+      border-color: var(--emerald);
+      color: #ffffff;
+      box-shadow: 0 0 15px rgba(16, 185, 129, 0.28);
+    }
+
+    @media (max-width: 820px) {
+      .tab-bar { top: 102px; }
+    }
+
+    /* ========================================================================
+       MAIN LAYOUT, CARDS, GRIDS & FORMS
+       ======================================================================== */
+    .main-wrap {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 16px 14px 88px;
+    }
+
+    .tab-panel { display: none; animation: fadeIn 0.16s ease; }
+    .tab-panel.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-banner {
+      background: linear-gradient(135deg, #101a2d 0%, #15233b 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .banner-title { font-size: 1.08rem; font-weight: 900; color: #f8fafc; }
+    .banner-sub { font-size: 0.8rem; color: var(--text-secondary); margin-top: 2px; }
+
+    .card {
+      background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-surface) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 15px;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 11px;
+      flex-wrap: wrap;
+    }
+
+    .card-ttl {
+      font-size: 0.84rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #6ee7b7;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+
+    @media (max-width: 980px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 780px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+
+    .fg { margin-bottom: 10px; }
+    .fl {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .fi, .ft, .fs {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      padding: 8px 10px;
+      outline: none;
+    }
+    .fi:focus, .ft:focus, .fs:focus { border-color: var(--cyan); }
+    .mono { font-family: var(--font-mono); font-weight: 700; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-decoration: none;
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .btn:hover:not(:disabled) { filter: brightness(1.08); }
+    .btn:active:not(:disabled) { transform: scale(0.97); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-sm { padding: 6px 9px; font-size: 0.71rem; }
+    .btn-block { width: 100%; }
+
+    .btn-emerald { background: linear-gradient(135deg, #10b981, #059669); color: #022c22; }
+    .btn-cyan { background: linear-gradient(135deg, #06b6d4, #0284c7); color: #042f49; }
+    .btn-amber { background: linear-gradient(135deg, #f59e0b, #d97706); color: #1c1002; }
+    .btn-violet { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #ffffff; }
+    .btn-crimson { background: linear-gradient(135deg, #ef4444, #dc2626); color: #ffffff; }
+    .btn-slate { background: var(--bg-elevated); border-color: var(--border-strong); color: var(--text-primary); }
+
+    .badge {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .b-emerald { background: var(--emerald-glow); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.45); }
+    .b-cyan { background: var(--cyan-glow); color: #67e8f9; border: 1px solid rgba(6, 182, 212, 0.45); }
+    .b-amber { background: var(--amber-glow); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.45); }
+    .b-violet { background: var(--violet-glow); color: #c4b5fd; border: 1px solid rgba(139, 92, 246, 0.45); }
+    .b-crimson { background: var(--crimson-glow); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.55); }
+
+    /* ========================================================================
+       TAB 1 ROSTER CARDS & LOGS
+       ======================================================================== */
+    .roster-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 11px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .roster-card:hover { border-color: var(--cyan); }
+    .roster-card.selected {
+      border-color: var(--emerald);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.14), rgba(25, 38, 60, 0.95));
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.22);
+    }
+    .roster-role { font-family: var(--font-mono); font-size: 0.67rem; font-weight: 800; color: #67e8f9; text-transform: uppercase; }
+    .roster-name { font-size: 0.92rem; font-weight: 800; color: #f8fafc; margin: 2px 0; }
+    .roster-phone { font-family: var(--font-mono); font-size: 0.78rem; color: #fcd34d; margin-bottom: 6px; }
+    .roster-status { font-size: 0.72rem; color: #cbd5e1; }
+
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .q-chip {
+      padding: 5px 9px;
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: #e2e8f0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .q-chip:hover { border-color: var(--emerald); color: #6ee7b7; }
+    .q-chip.active-cue {
+      background: rgba(16, 185, 129, 0.22);
+      border-color: var(--emerald);
+      color: #6ee7b7;
+    }
+
+    .log-stream {
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 10px;
+      max-height: 280px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+    }
+    .log-row {
+      padding: 8px 10px;
+      border-radius: 8px;
+      border-left: 3px solid var(--cyan);
+      background: rgba(25, 38, 60, 0.65);
+    }
+    .log-row.out { border-left-color: var(--emerald); }
+    .log-row.in { border-left-color: var(--amber); }
+    .log-row.warn { border-left-color: var(--crimson); background: rgba(239, 68, 68, 0.14); }
+    .log-meta { display: flex; justify-content: space-between; font-size: 0.67rem; color: var(--text-secondary); margin-bottom: 3px; }
+
+    /* ========================================================================
+       TAB 2 OFFLINE CANVAS MAP & DUAL-AUDIO DECK
+       ======================================================================== */
+    .canvas-map-wrap {
+      background: #050910;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .topo-canvas {
+      width: 100%;
+      height: 225px;
+      display: block;
+      cursor: crosshair;
+      background: #060b14;
+    }
+    .map-caption-bar {
+      padding: 7px 10px;
+      background: rgba(6, 10, 17, 0.95);
+      border-top: 1px solid var(--border-strong);
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      color: #67e8f9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .audio-deck-box {
+      background: #060b14;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 11px;
+      margin-bottom: 10px;
+    }
+    .audio-deck-box.baseline { border-left: 4px solid var(--cyan); }
+    .audio-deck-box.snr-live { border-left: 4px solid var(--emerald); }
+    .audio-deck-hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 7px;
+      flex-wrap: wrap;
+    }
+    .audio-player-el {
+      width: 100%;
+      height: 36px;
+      margin-top: 7px;
+      border-radius: 8px;
+    }
+
+    /* ========================================================================
+       ANALYTICAL RESULT BLOCKS & VERDICT BANNERS
+       ======================================================================== */
+    .verdict-box {
+      padding: 11px 13px;
+      border-radius: 12px;
+      font-family: var(--font-mono);
+      font-weight: 800;
+      font-size: 0.8rem;
+      margin-bottom: 12px;
+      border: 2px solid var(--amber);
+      background: var(--amber-glow);
+      color: #fcd34d;
+    }
+    .verdict-box.go { border-color: var(--emerald); background: var(--emerald-glow); color: #6ee7b7; }
+    .verdict-box.nogo { border-color: var(--crimson); background: var(--crimson-glow); color: #fca5a5; }
+
+    .result-stack { display: flex; flex-direction: column; gap: 9px; }
+    .r-block {
+      background: var(--bg-elevated);
+      border-left: 4px solid var(--cyan);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .r-block.emerald { border-left-color: var(--emerald); }
+    .r-block.amber { border-left-color: var(--amber); }
+    .r-block.violet { border-left-color: var(--violet); }
+    .r-block.crimson { border-left-color: var(--crimson); }
+    .r-title { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 900; text-transform: uppercase; margin-bottom: 4px; color: #67e8f9; }
+    .r-body { font-size: 0.82rem; color: var(--text-primary); }
+
+    .mini-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 6px; }
+    @media (max-width: 620px) { .mini-grid { grid-template-columns: 1fr; } }
+    .m-box { background: var(--bg-input); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 7px 9px; }
+    .m-lbl { font-family: var(--font-mono); font-size: 0.67rem; font-weight: 800; color: var(--amber); margin-bottom: 2px; }
+    .m-val { font-size: 0.78rem; color: #f1f5f9; }
+
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 6px;
+      font-size: 0.81rem;
+      cursor: pointer;
+    }
+    .check-row input { width: 17px; height: 17px; accent-color: var(--emerald); cursor: pointer; }
+
+    /* ========================================================================
+       MODALS, COVER & TOAST
+       ======================================================================== */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(5, 9, 16, 0.96);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .modal-bg.active { display: flex; }
+
+    .pin-card {
+      width: 100%;
+      max-width: 330px;
+      background: var(--bg-surface);
+      border: 1px solid var(--amber);
+      border-radius: 18px;
+      padding: 20px 16px;
+      text-align: center;
+    }
+    .pin-dots { display: flex; justify-content: center; gap: 14px; margin: 14px 0; }
+    .p-dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--border-strong); }
+    .p-dot.on { background: var(--amber); border-color: var(--amber); box-shadow: 0 0 8px var(--amber); }
+
+    .keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .k-btn {
+      padding: 13px;
+      font-size: 1.1rem;
+      font-weight: 800;
+      font-family: var(--font-mono);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+    .k-btn:active { background: var(--amber); color: #1c1002; }
+
+    .cover-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 130;
+      background: #f8fafc;
+      color: #0f172a;
+      display: none;
+      overflow-y: auto;
+      padding: 24px 16px;
+    }
+    .cover-screen.active { display: block; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #142034;
+      border: 1px solid var(--emerald);
+      color: #f8fafc;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.75);
+      z-index: 150;
+      opacity: 0;
+      transition: all 0.2s ease;
+      pointer-events: none;
+      max-width: 92vw;
+      text-align: center;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================================================
+       TOP HEADER BAR
+       ====================================================================== -->
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+            <polygon points="12 2 20 7 20 17 12 22 4 17 4 7 12 2"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">VANGUARD FORWARD CERTAINTY — KM 5D DOCTRINE (OFFLINE AUDIO EDITION)</div>
+          <div class="brand-sub">
+            <span class="offline-dot"></span>
+            <span>100% OFFLINE AIR-GAPPED • DUAL-AUDIO S&amp;R PAIRING • ZERO CAMERA GUESSWORK</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="clock-pill" id="sysClock">00:00:00 | -- ---</div>
+        <button type="button" class="hdr-btn hdr-airgap" id="airgapStatusBtn">AIR-GAPPED: AUDIO C2</button>
+        <button type="button" class="hdr-btn hdr-cover" id="openCoverBtn">Cover</button>
+        <button type="button" class="hdr-btn hdr-pin" id="openPinBtn">PIN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       5 OPERATIONAL TABS
+       ====================================================================== -->
+  <nav class="tab-bar">
+    <div class="tab-bar-inner">
+      <button type="button" class="nav-tab active" data-tab="tab-officers">1. Officers &amp; QRT</button>
+      <button type="button" class="nav-tab" data-tab="tab-terrain">2. Dual-Audio S&amp;R &amp; 5D Terrain</button>
+      <button type="button" class="nav-tab" data-tab="tab-snr">3. S&amp;R Audio Log &amp; Ingress</button>
+      <button type="button" class="nav-tab" data-tab="tab-intel">4. 5D &amp; BOS Intel</button>
+      <button type="button" class="nav-tab" data-tab="tab-sos">5. Crisis SOS</button>
+    </div>
+  </nav>
+
+  <!-- ======================================================================
+       MAIN APPLICATION BODY
+       ====================================================================== -->
+  <main class="main-wrap">
+
+    <!-- ====================================================================
+         TAB 1: 1. OFFICERS & QRT
+         ==================================================================== -->
+    <section id="tab-officers" class="tab-panel active">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">1. Officers, QRT Command &amp; Three-Tier Tactical C2</h1>
+          <p class="banner-sub">Direct order dispatch to Major 1–3, Lt Col 1–3, and QRT Alpha/Bravo with incoming reply log, command log, and forward S&amp;R screen doctrine.</p>
+        </div>
+        <span class="badge b-emerald">OFFLINE C2 ACTIVE</span>
+      </div>
+
+      <!-- Officer & QRT Roster (8 Cards) -->
+      <div class="card">
+        <div class="card-hdr">
+          <div class="card-ttl">A. Command &amp; QRT Roster (Tap Card to Select Recipient)</div>
+          <button type="button" class="btn btn-slate btn-sm" id="togglePhoneEditorBtn">Edit Telephone Numbers</button>
+        </div>
+
+        <div id="phoneEditorDrawer" style="display: none; background: var(--bg-input); border: 1px solid var(--border-strong); border-radius: 12px; padding: 10px; margin-bottom: 12px;">
+          <div class="grid-4" id="phoneInputsGrid"></div>
+          <div style="margin-top: 8px; display: flex; justify-content: flex-end;">
+            <button type="button" class="btn btn-emerald btn-sm" id="savePhonesBtn">Save Roster Numbers</button>
+          </div>
+        </div>
+
+        <div class="grid-4" id="rosterCardsGrid"></div>
+      </div>
+
+      <div class="grid-2">
+        <!-- Direct Order Dispatch & Incoming Reply Logger -->
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">B. Direct Tactical Order Dispatch &amp; Reply Logger</div>
+            <span class="badge b-cyan" id="selectedTargetBadge">TARGET: MAJOR 1</span>
+          </div>
+
+          <div class="fl">Quick Tactical Order Chips (Tap to Insert)</div>
+          <div class="chip-wrap" id="orderChips">
+            <button type="button" class="q-chip" data-order="Hold current concealed position & maintain strict EMCON.">Hold &amp; EMCON</button>
+            <button type="button" class="q-chip" data-order="Deploy forward S&R scouts ahead to clear choke & verify egress.">Forward S&R Screen</button>
+            <button type="button" class="q-chip" data-order="Launch QRT immediately to reinforce sector & block flank.">QRT Flank Reinforce</button>
+            <button type="button" class="q-chip" data-order="Execute hasty break-contact via Alternate Egress to ERP.">Break Contact to ERP</button>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="orderTextInput">Tactical Order / Directive</label>
+            <textarea id="orderTextInput" class="ft" rows="2">Deploy forward S&R scouts ahead to clear choke & verify egress.</textarea>
+          </div>
+
+          <div class="grid-2" style="gap: 8px; margin-bottom: 12px;">
+            <button type="button" class="btn btn-emerald" id="logOrderBtn">LOG OUTGOING ORDER</button>
+            <button type="button" class="btn btn-cyan" id="smsOrderBtn">OPEN SMS / COPY ORDER</button>
+          </div>
+
+          <div style="border-top: 1px solid var(--border-subtle); padding-top: 10px;">
+            <label class="fl" for="incomingReplyInput">Log Incoming Officer / QRT Reply</label>
+            <div style="display: flex; gap: 8px;">
+              <input type="text" id="incomingReplyInput" class="fi" placeholder="e.g., QRT Alpha en route via SW spur; grid clear..." />
+              <button type="button" class="btn btn-amber btn-sm" id="logReplyBtn" style="flex-shrink: 0;">LOG REPLY</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Command & QRT Log -->
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">C. Active Command &amp; QRT Log</div>
+            <button type="button" class="btn btn-slate btn-sm" id="clearCommandLogBtn">Clear Log</button>
+          </div>
+          <div class="log-stream" id="commandLogStream"></div>
+        </div>
+      </div>
+
+      <!-- Coordinated Forward S&R Screen & Three-Tier Tactical C2 Architecture -->
+      <div class="card" style="border-color: rgba(6, 182, 212, 0.45);">
+        <div class="card-hdr">
+          <div class="card-ttl" style="color: #67e8f9;">D. Coordinated Forward S&amp;R Screen &amp; Three-Tier Tactical C2 Architecture</div>
+          <span class="badge b-cyan">DOCTRINE ANCHOR</span>
+        </div>
+        <p style="font-size: 0.83rem; color: #e2e8f0; margin-bottom: 10px;">
+          Forward Surveillance &amp; Reconnaissance (S&amp;R) nodes and scouts deploy ahead of the main detachment to detect traps, enemy positions, and PIR gaps early—operating in full synchronization across the <strong>QRT</strong>, <strong>ISR</strong>, and the <strong>Combat Element</strong> under a unified three-tier command structure:
+        </p>
+        <div class="grid-3">
+          <div class="m-box">
+            <div class="m-lbl" style="color: #6ee7b7;">1. DEEP FORWARD TACTICAL C2 NODE</div>
+            <div class="m-val">Leads deep penetration &amp; forward S&amp;R scout screens; provides real-time ground truth, early ambush/IED warning, and immediate local tactical control.</div>
+          </div>
+          <div class="m-box">
+            <div class="m-lbl" style="color: #67e8f9;">2. FORWARD TACTICAL C2 NODE</div>
+            <div class="m-val">Synchronizes main combat maneuver, ingress/egress lanes, and local QRT/fire support right behind the forward screen.</div>
+          </div>
+          <div class="m-box">
+            <div class="m-lbl" style="color: #fcd34d;">3. BASE TACTICAL C2 NODE</div>
+            <div class="m-val">Coordinates rear ISR/drone feeds, reserve QRT launch, CASEVAC/resupply staging, and higher headquarters command continuity.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 2: 2. DUAL-AUDIO S&R PAIRING & 5D TERRAIN / ROUTE ANALYSIS
+         ==================================================================== -->
+    <section id="tab-terrain" class="tab-panel">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">2. Dual-Audio S&amp;R Pairing, Unlocked GPS &amp; 5D / Route / Ambush Analyzer</h1>
+          <p class="banner-sub">Pair your permanent Baseline S&amp;R/Intel Audio File with the S&amp;R Team's recorded phone call, select scout cues/SALUTE notes, and generate deterministic 5D, BOS &amp; route analysis.</p>
+        </div>
+        <span class="badge b-emerald" id="gpsStatusBadge">GPS / GRID UNLOCKED</span>
+      </div>
+
+      <div class="grid-2">
+        <!-- Left Column: Unlocked Live GPS Map + Dual-Audio Pairing Deck + Scout Cues/SALUTE -->
+        <div>
+          <!-- Unlocked Live GPS & Offline Tactical Grid Map -->
+          <div class="card">
+            <div class="card-hdr">
+              <div class="card-ttl">A. Unlocked Live GPS &amp; Offline Tactical Grid Map</div>
+              <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                <button type="button" class="btn btn-emerald btn-sm" id="deviceGpsBtn">Acquire Live GPS</button>
+                <button type="button" class="btn btn-cyan btn-sm" id="watchGpsBtn">Live Track: ON</button>
+                <button type="button" class="btn btn-slate btn-sm" id="cycleTerrainStyleBtn">Toggle Grid Layer</button>
+              </div>
+            </div>
+
+            <div id="gpsTelemetryBar" style="background: var(--bg-input); border: 1px solid var(--border-strong); border-radius: 10px; padding: 7px 10px; margin-bottom: 8px; font-family: var(--font-mono); font-size: 0.72rem; color: #6ee7b7; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px;">
+              <span id="gpsFixReadout">GPS RECEIVER: Tap Acquire Live GPS or type any Grid below (unlocked)...</span>
+              <span id="gpsTelemetryMetrics" style="color: #67e8f9;">ACC: -- | ALT: -- | HDG: -- | SPD: --</span>
+            </div>
+
+            <div class="grid-2" style="gap: 8px; margin-bottom: 8px;">
+              <div>
+                <label class="fl" for="gridCoordInput">Unlocked Grid / Coordinates (Lat, Lon, MGRS, or Free Ref)</label>
+                <input type="text" id="gridCoordInput" class="fi mono" placeholder="Enter any Grid or tap Acquire Live GPS..." />
+              </div>
+              <div>
+                <label class="fl" for="terrainTypeSelect">Reported Terrain / Sector Classification</label>
+                <select id="terrainTypeSelect" class="fs">
+                  <option value="AUTO">AUTO — Parse from S&amp;R Report &amp; Cues</option>
+                  <option value="MOUNTAIN_RIDGE">Mountain Ridge / High Ground / Saddle</option>
+                  <option value="RIVER_CULVERT">River / Nallah / Bridge / Culvert</option>
+                  <option value="FOREST_VEGETATION">Forest / Dense Foliage / Jungle</option>
+                  <option value="URBAN_CORRIDOR">Built-Up / Urban / Compound / Room</option>
+                  <option value="OPEN_FIELD">Open Field / Valley / Clearing</option>
+                  <option value="LOW_LIGHT">Low-Light / Night Sector</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="canvas-map-wrap">
+              <canvas id="topoCanvas" class="topo-canvas" width="600" height="225"></canvas>
+              <div class="map-caption-bar">
+                <span id="canvasGridReadout">UNLOCKED GRID • CLICK MAP TO SET AIMPOINT</span>
+                <span style="color: #6ee7b7;" id="mapLegendLabel">GREEN: LEAST DANGEROUS | RED: AMBUSH ZONE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- DUAL-AUDIO S&R PAIRING DECK -->
+          <div class="card">
+            <div class="card-hdr">
+              <div class="card-ttl">B. Dual-Audio S&amp;R Intelligence Deck (Baseline + S&amp;R Call)</div>
+              <span class="badge b-cyan" id="audioPairStatusBadge">AUDIO DECK READY</span>
+            </div>
+
+            <!-- Slot 1: Permanent Baseline S&R / Intel Audio File -->
+            <div class="audio-deck-box baseline">
+              <div class="audio-deck-hdr">
+                <span style="font-family: var(--font-mono); font-size: 0.74rem; font-weight: 800; color: #67e8f9;">
+                  1. BASELINE S&amp;R / INTEL AUDIO FILE (Saved Phone Reference)
+                </span>
+                <span class="badge b-cyan" id="baselineFileBadge">NOT LOADED</span>
+              </div>
+              <div style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center;">
+                <input type="file" id="baselineAudioFileInput" class="fi" accept="audio/*" style="flex: 1 1 200px; padding: 6px;" />
+                <button type="button" class="btn btn-slate btn-sm" id="showBaselineScriptBtn">Baseline Script</button>
+              </div>
+              <div id="baselineScriptBox" style="display: none; margin-top: 8px; padding: 8px; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 8px; font-size: 0.76rem; color: #cbd5e1;">
+                <strong>Baseline Voice Recording Script (Record once on your phone &amp; load above):</strong><br/>
+                <em>"Vanguard Forward Certainty — Surveillance and Reconnaissance and Intelligence Baseline File. Sector status: Forward S&amp;R screen active ahead of main element. Three-tier C2 synchronized across Deep Forward, Forward, and Base nodes. Terrain cues: High ground, ridge crest, reverse slope, dead ground, concealed flank, choke point, culvert, bridge, narrow defile, open kill zone. Threat cues: Hostile contact, ambush, sniper, LMG, RPG, IED, mine, tripwire, drone overhead, signature compromise. Verdicts: GO clear to advance, HOLD maintain cover and observe, NO-GO hazard confirmed bypass or alternate egress, Rally Point, CASEVAC, QRT scramble."</em>
+              </div>
+              <audio id="baselineAudioPlayer" class="audio-player-el" controls style="display: none;"></audio>
+            </div>
+
+            <!-- Slot 2: Live S&R Team Call / Voice Report Recorder & File Pull -->
+            <div class="audio-deck-box snr-live">
+              <div class="audio-deck-hdr">
+                <span style="font-family: var(--font-mono); font-size: 0.74rem; font-weight: 800; color: #6ee7b7;">
+                  2. S&amp;R TEAM CALL / VOICE REPORT (Record Live or Pull Call Audio)
+                </span>
+                <span class="badge b-emerald" id="snrRecBadge">STANDBY</span>
+              </div>
+
+              <div class="grid-3" style="gap: 6px; margin-bottom: 8px;">
+                <button type="button" class="btn btn-crimson btn-sm" id="startAudioRecBtn">Record S&amp;R Call</button>
+                <button type="button" class="btn btn-amber btn-sm" id="stopAudioRecBtn" disabled>Stop &amp; Save</button>
+                <a class="btn btn-slate btn-sm" id="downloadSnrAudioBtn" style="pointer-events: none; opacity: 0.45;" download="SNR_Call_Report.webm">Save File</a>
+              </div>
+
+              <div class="fg" style="margin-bottom: 4px;">
+                <label class="fl" for="snrCallFileInput">Or Pull Recorded S&amp;R Call Audio File from Phone</label>
+                <input type="file" id="snrCallFileInput" class="fi" accept="audio/*" style="padding: 6px;" />
+              </div>
+
+              <audio id="snrAudioPlayer" class="audio-player-el" controls style="display: none;"></audio>
+            </div>
+
+            <!-- Quick Tactical Cue Chips + Structured SALUTE & S&R Transcript -->
+            <div class="fl">Quick S&amp;R Voice Cue Tags (Tap Any Cues Heard in S&amp;R Call)</div>
+            <div class="chip-wrap" id="snrCueChips">
+              <button type="button" class="q-chip" data-cue="high ground / ridge crest occupied">High Ground / Ridge</button>
+              <button type="button" class="q-chip" data-cue="choke point / culvert / bridge ahead">Choke / Culvert / Bridge</button>
+              <button type="button" class="q-chip" data-cue="suspected ambush / crossfire lane">Ambush / Crossfire</button>
+              <button type="button" class="q-chip" data-cue="suspected IED / tripwire / mine">IED / Tripwire</button>
+              <button type="button" class="q-chip" data-cue="covered flank / dead ground available">Covered Flank / Dead Ground</button>
+              <button type="button" class="q-chip" data-cue="dense foliage / canopy concealment">Dense Foliage Cover</button>
+              <button type="button" class="q-chip" data-cue="open kill zone / exposed approach">Open Kill Zone</button>
+              <button type="button" class="q-chip" data-cue="route clear / no hostile contact">Route Clear / No Contact</button>
+            </div>
+
+            <!-- Optional SALUTE Boxes -->
+            <div class="grid-3" style="gap: 6px; margin-bottom: 8px;">
+              <div>
+                <label class="fl" for="saluteS">S — Size (Optional)</label>
+                <input type="text" id="saluteS" class="fi" placeholder="e.g., 4-6 hostiles" />
+              </div>
+              <div>
+                <label class="fl" for="saluteA">A — Activity (Optional)</label>
+                <input type="text" id="saluteA" class="fi" placeholder="e.g., watching culvert" />
+              </div>
+              <div>
+                <label class="fl" for="saluteL">L — Location (Optional)</label>
+                <input type="text" id="saluteL" class="fi" placeholder="e.g., east ridge spur" />
+              </div>
+              <div>
+                <label class="fl" for="saluteU">U — Unit (Optional)</label>
+                <input type="text" id="saluteU" class="fi" placeholder="e.g., forward scout cell" />
+              </div>
+              <div>
+                <label class="fl" for="saluteT">T — Time (Optional)</label>
+                <input type="text" id="saluteT" class="fi" placeholder="e.g., 1815 hrs" />
+              </div>
+              <div>
+                <label class="fl" for="saluteE">E — Equipment (Optional)</label>
+                <input type="text" id="saluteE" class="fi" placeholder="e.g., LMG, optics, radio" />
+              </div>
+            </div>
+
+            <div class="fg">
+              <label class="fl" for="freeIntelInput">S&amp;R Voice Report Summary / Key Spoken Details</label>
+              <textarea id="freeIntelInput" class="ft" rows="3" placeholder="Enter or paste what the S&R team reported on the call (e.g., Nallah culvert ahead is covered from east ridge; SW wooded spur gives dead ground for flank approach)..."></textarea>
+            </div>
+
+            <div class="grid-2" style="gap: 8px;">
+              <button type="button" class="btn btn-emerald" id="runOfflineTerrainBtn">ANALYZE PAIRED AUDIO &amp; 5D / BOS</button>
+              <button type="button" class="btn btn-amber" id="pushGapsToSnrBtn">LOG PAIRED AUDIO TO S&amp;R →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: 7-Dimension KM 5D, Ambush Points, Advantages & BOS Analysis -->
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">C. S&amp;R Intelligence Diagnosis: Routes, Ambush Points, 5D &amp; BOS</div>
+            <span class="badge b-emerald" id="analysisModeBadge">DETERMINISTIC PARSER</span>
+          </div>
+          <div class="verdict-box" id="terrainVerdictBanner">READY: Pair Baseline + S&amp;R Call Audio (or select cues/notes) to compute dangerous vs. safe routes, ambush points, advantages, 5D &amp; BOS.</div>
+          <div class="result-stack" id="terrainAnalysisOutput"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 3: 3. S&R AUDIO LOG, VERDICTS & INGRESS
+         ==================================================================== -->
+    <section id="tab-snr" class="tab-panel">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">3. S&amp;R Audio Archive, GO / HOLD / NO-GO Verdicts &amp; Ingress / Egress</h1>
+          <p class="banner-sub">Replay saved S&amp;R call audio clips, log GO/HOLD/NO-GO clearance verdicts, and verify ingress/egress readiness.</p>
+        </div>
+        <span class="badge b-cyan" id="snrBannerBadge">S&amp;R STANDBY</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">A. S&amp;R Tasking, Paired Audio Archive &amp; GO / HOLD / NO-GO Verdicts</div>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="snrTaskInput">Forward S&amp;R Reconnaissance Tasking</label>
+            <textarea id="snrTaskInput" class="ft" rows="2">Validate least dangerous SF entry route, screen ambush/choke points, and verify alternate egress before main element movement.</textarea>
+          </div>
+
+          <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px;">
+            <button type="button" class="btn btn-cyan btn-sm" id="dispatchSnrTaskBtn">Dispatch S&amp;R Task</button>
+            <button type="button" class="btn btn-emerald btn-sm" id="verdictGoBtn">Verdict: GO</button>
+            <button type="button" class="btn btn-amber btn-sm" id="verdictHoldBtn">Verdict: HOLD</button>
+            <button type="button" class="btn btn-crimson btn-sm" id="verdictNoGoBtn">Verdict: NO-GO</button>
+          </div>
+
+          <div class="verdict-box" id="snrVerdictBanner">LATEST S&amp;R VERDICT: Awaiting forward scout report.</div>
+
+          <div class="fg">
+            <label class="fl" for="snrReportNoteInput">Scout / S&amp;R Ground Observation Note (Attaches Latest S&amp;R Audio Automatically)</label>
+            <input type="text" id="snrReportNoteInput" class="fi" placeholder="Enter scout observation before logging verdict..." />
+          </div>
+
+          <div class="log-stream" id="snrLogStream"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">B. Ingress / Egress &amp; Rally Readiness Checklist</div>
+          </div>
+          <div id="ingressChecklistBox"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 4: 4. 5D & BOS INTEL
+         ==================================================================== -->
+    <section id="tab-intel" class="tab-panel">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">4. KM 5D, Reverse 5D, Enemy/Friendly BOS &amp; Counter-Deception</h1>
+          <p class="banner-sub">Synthesize enemy intent/MLCOA, Priority Intelligence Requirements (PIRs), counter-deception checks, 5D/Reverse-5D, and BOS posture offline.</p>
+        </div>
+        <span class="badge b-violet">STRATEGIC &amp; TACTICAL FUSION</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">A. Intel &amp; Deception Inputs</div>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="enemyIntentInput">Assessed Enemy Intent &amp; Most Likely COA (MLCOA)</label>
+            <textarea id="enemyIntentInput" class="ft" rows="2">Deny SF approach corridors using concealed observation posts, choke traps, and rapid flank counter-patrols.</textarea>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="deceptionCluesInput">Deception / Spoofing Indicators Observed</label>
+            <input type="text" id="deceptionCluesInput" class="fi" value="Unverified radio chatter, staged decoy tracks near open approaches, erratic movement" />
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="pirFocusInput">Priority Intelligence Requirements (PIRs)</label>
+            <input type="text" id="pirFocusInput" class="fi" value="Confirm exact enemy C2/OP locations, ambush triggers, and unguarded covered ingress" />
+          </div>
+
+          <button type="button" class="btn btn-violet btn-block" id="generate5dBosBtn">GENERATE 5D, REVERSE 5D &amp; BOS ESTIMATE</button>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">B. Synthesized KM 5D, Reverse 5D &amp; BOS Output</div>
+          </div>
+          <div class="result-stack" id="intel5dBosOutput"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 5: 5. CRISIS SOS
+         ==================================================================== -->
+    <section id="tab-sos" class="tab-panel">
+      <div class="section-banner" style="border-color: rgba(239, 68, 68, 0.55);">
+        <div>
+          <h1 class="banner-title" style="color: #fca5a5;">5. Crisis SOS, Offline Morse Audio, Visual Strobe &amp; Drills</h1>
+          <p class="banner-sub">Emergency distress coordinate packet, built-in Web Audio Morse SOS beeper, visual strobe flasher, and immediate survival drills.</p>
+        </div>
+        <span class="badge b-crimson">EMERGENCY CONTINGENCY</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card" style="border-color: rgba(239, 68, 68, 0.45);">
+          <div class="card-hdr">
+            <div class="card-ttl" style="color: #fca5a5;">A. Offline SOS Beacon &amp; Distress Packet</div>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="sosGridInput">Distress Grid / Location (Unlocked / Auto-Synced with Live GPS)</label>
+            <input type="text" id="sosGridInput" class="fi mono" placeholder="Live GPS or manual distress grid..." />
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="sosSituationInput">Emergency Situation Summary</label>
+            <input type="text" id="sosSituationInput" class="fi" value="Detachment pinned / delayed extraction — require QRT / CASEVAC coordination" />
+          </div>
+
+          <div class="grid-3" style="gap: 8px; margin-bottom: 10px;">
+            <button type="button" class="btn btn-crimson" id="toggleMorseBtn">Morse SOS Audio</button>
+            <button type="button" class="btn btn-amber" id="toggleStrobeBtn">Visual Strobe</button>
+            <button type="button" class="btn btn-cyan" id="copySosPacketBtn">Copy SOS Packet</button>
+          </div>
+
+          <div class="log-stream" id="sosPacketPreview" style="max-height: 110px;"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">B. Emergency Field Drills (Zero-Net)</div>
+          </div>
+          <div class="result-stack">
+            <div class="r-block crimson">
+              <div class="r-title" style="color: #fca5a5;">1. Ambush / Sudden Contact</div>
+              <div class="r-body">Return immediate fire, deploy cover/smoke, assault through Near (&lt;50m) or suppress &amp; bound to covered ground Far (&gt;50m), and regroup at ERP.</div>
+            </div>
+            <div class="r-block amber">
+              <div class="r-title" style="color: #fcd34d;">2. Suspected IED / Choke Trap</div>
+              <div class="r-body">Halt 150m short, never touch wires or markers, clear flanking cover first, and bypass via masked routes.</div>
+            </div>
+            <div class="r-block emerald">
+              <div class="r-title" style="color: #6ee7b7;">3. Comms / Sensor Compromise</div>
+              <div class="r-body">Enforce Airplane/EMCON mode, extinguish heat/light, step PACER fallback, and execute Commander's Intent.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       4-DIGIT PIN MODAL
+       ====================================================================== -->
+  <div class="modal-bg" id="pinModal" role="dialog" aria-modal="true">
+    <div class="pin-card">
+      <h2 style="font-size: 1rem; font-weight: 900; color: #f8fafc;">VANGUARD CONSOLE PIN LOCK</h2>
+      <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;" id="pinStatusLabel">Enter 4-Digit PIN (Default: 1234)</p>
+      <div class="pin-dots" id="pinDots">
+        <span class="p-dot"></span><span class="p-dot"></span><span class="p-dot"></span><span class="p-dot"></span>
+      </div>
+      <div class="keypad" id="pinKeypad">
+        <button type="button" class="k-btn" data-key="1">1</button>
+        <button type="button" class="k-btn" data-key="2">2</button>
+        <button type="button" class="k-btn" data-key="3">3</button>
+        <button type="button" class="k-btn" data-key="4">4</button>
+        <button type="button" class="k-btn" data-key="5">5</button>
+        <button type="button" class="k-btn" data-key="6">6</button>
+        <button type="button" class="k-btn" data-key="7">7</button>
+        <button type="button" class="k-btn" data-key="8">8</button>
+        <button type="button" class="k-btn" data-key="9">9</button>
+        <button type="button" class="k-btn" data-key="clr" style="font-size: 0.78rem; color: #fca5a5;">CLR</button>
+        <button type="button" class="k-btn" data-key="0">0</button>
+        <button type="button" class="k-btn" data-key="new" style="font-size: 0.7rem; color: #fcd34d;">NEW PIN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       DECOY COVER SCREEN
+       ====================================================================== -->
+  <div class="cover-screen" id="coverScreen">
+    <div style="max-width: 620px; margin: 0 auto;">
+      <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #cbd5e1; padding-bottom:12px; margin-bottom:16px;">
+        <div>
+          <div style="font-size: 1.1rem; font-weight: 800; color: #0f172a;">Field Barometric &amp; Contour Reference</div>
+          <div style="font-size: 0.78rem; color: #64748b;">Offline Survey Notes — Air-Gapped</div>
+        </div>
+        <button type="button" id="closeCoverBtn" style="background:#e2e8f0; border:1px solid #94a3b8; color:#334155; padding:6px 12px; border-radius:8px; font-size:0.76rem; font-weight:800; cursor:pointer;">Close Cover</button>
+      </div>
+      <div style="background:#fff; border:1px solid #cbd5e1; border-radius:12px; padding:16px;">
+        <div style="font-weight:700; margin-bottom:6px;">Elevation &amp; Visibility Log</div>
+        <p style="font-size:0.88rem; color:#475569;">Offline local barometric and contour reference screen.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toastBar" role="status"></div>
+
+  <!-- ======================================================================
+       SINGLE CONSOLIDATED 100% OFFLINE AUDIO-COMPATIBLE JAVASCRIPT ENGINE
+       ====================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const Store = {
+        read(k, fallback) {
+          try {
+            const v = localStorage.getItem(k);
+            return v !== null ? JSON.parse(v) : fallback;
+          } catch (e) { return fallback; }
+        },
+        write(k, v) {
+          try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
+        }
+      };
+
+      const toastEl = document.getElementById('toastBar');
+      let toastTimer = null;
+      function notify(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+      }
+
+      function stampTime() {
+        const d = new Date();
+        return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}:${String(d.getSeconds()).padStart(2, '0')}`;
+      }
+
+      function copyClipboard(txt) {
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      // Live System Clock
+      function tickClock() {
+        const d = new Date();
+        const months = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+        const hh = String(d.getHours()).padStart(2, '0');
+        const mm = String(d.getMinutes()).padStart(2, '0');
+        const ss = String(d.getSeconds()).padStart(2, '0');
+        document.getElementById('sysClock').textContent = `${hh}:${mm}:${ss} | ${String(d.getDate()).padStart(2, '0')} ${months[d.getMonth()]}`;
+      }
+      setInterval(tickClock, 1000);
+      tickClock();
+
+      document.getElementById('airgapStatusBtn').addEventListener('click', () => {
+        notify('100% Offline Air-Gapped Audio Edition — Zero Internet, Zero API Key, Zero Camera Guesswork');
+      });
+
+      // Tab Switching
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.tab;
+          document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b === btn));
+          document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === target));
+          if (target === 'tab-terrain') {
+            resizeAndDrawTopoMap();
+          }
+        });
+      });
+
+      // ====================================================================
+      // TAB 1: OFFICERS & QRT ROSTER, DIRECT ORDER DISPATCH & LOGGING
+      // ====================================================================
+      const defaultRoster = [
+        { id: 'maj1', role: 'Major 1', name: 'Maj R. Sharma (Deep C2)', phone: '+91-98001-10001', status: 'Forward S&R Lead • Active' },
+        { id: 'maj2', role: 'Major 2', name: 'Maj V. Nair (Forward C2)', phone: '+91-98001-10002', status: 'Main Maneuver • Active' },
+        { id: 'maj3', role: 'Major 3', name: 'Maj K. Singh (ISR / Fire)', phone: '+91-98001-10003', status: 'Overwatch Link • Active' },
+        { id: 'ltc1', role: 'Lt Col 1', name: 'Lt Col A. Verma (Sector CO)', phone: '+91-98001-20001', status: 'Tactical C2 • Online' },
+        { id: 'ltc2', role: 'Lt Col 2', name: 'Lt Col S. Menon (Ops Coord)', phone: '+91-98001-20002', status: 'Base C2 Sync • Online' },
+        { id: 'ltc3', role: 'Lt Col 3', name: 'Lt Col D. Rathore (Intel/5D)', phone: '+91-98001-20003', status: 'PIR Fusion • Online' },
+        { id: 'qrta', role: 'QRT Alpha', name: 'QRT Alpha (Strike Squad)', phone: '+91-98001-30001', status: '5-Min Standby • Ready' },
+        { id: 'qrtb', role: 'QRT Bravo', name: 'QRT Bravo (Flank/CASEVAC)', phone: '+91-98001-30002', status: 'Reserve Spur • Ready' }
+      ];
+
+      let roster = Store.read('vg_audio_roster_v1', defaultRoster);
+      let selectedMemberId = roster[0].id;
+      let cmdLogs = Store.read('vg_audio_cmdlog_v1', [
+        { kind: 'out', tag: 'NET INIT', text: 'Air-gapped Three-Tier C2 net active. Dual-Audio S&R engine ready.', time: stampTime() }
+      ]);
+
+      function getSelectedMember() {
+        return roster.find(r => r.id === selectedMemberId) || roster[0];
+      }
+
+      function renderRoster() {
+        const grid = document.getElementById('rosterCardsGrid');
+        grid.innerHTML = '';
+        roster.forEach(m => {
+          const card = document.createElement('div');
+          card.className = `roster-card ${m.id === selectedMemberId ? 'selected' : ''}`;
+          card.innerHTML = `
+            <div class="roster-role">${escapeHtml(m.role)}</div>
+            <div class="roster-name">${escapeHtml(m.name)}</div>
+            <div class="roster-phone">${escapeHtml(m.phone)}</div>
+            <div class="roster-status">${escapeHtml(m.status)}</div>
+          `;
+          card.addEventListener('click', () => {
+            selectedMemberId = m.id;
+            document.getElementById('selectedTargetBadge').textContent = `TARGET: ${m.role.toUpperCase()}`;
+            renderRoster();
+            notify(`Selected ${m.role} (${m.name})`);
+          });
+          grid.appendChild(card);
+        });
+      }
+
+      function renderCommandLog() {
+        const box = document.getElementById('commandLogStream');
+        box.innerHTML = '';
+        cmdLogs.slice().reverse().forEach(entry => {
+          const row = document.createElement('div');
+          row.className = `log-row ${entry.kind}`;
+          row.innerHTML = `<div class="log-meta"><span>${escapeHtml(entry.tag)}</span><span>${escapeHtml(entry.time)}</span></div><div>${escapeHtml(entry.text)}</div>`;
+          box.appendChild(row);
+        });
+      }
+
+      function pushCommandLog(kind, tag, text) {
+        cmdLogs.push({ kind, tag, text, time: stampTime() });
+        if (cmdLogs.length > 80) cmdLogs.shift();
+        Store.write('vg_audio_cmdlog_v1', cmdLogs);
+        renderCommandLog();
+      }
+
+      document.getElementById('togglePhoneEditorBtn').addEventListener('click', () => {
+        const drawer = document.getElementById('phoneEditorDrawer');
+        const isOpen = drawer.style.display !== 'none';
+        drawer.style.display = isOpen ? 'none' : 'block';
+        if (!isOpen) {
+          const wrap = document.getElementById('phoneInputsGrid');
+          wrap.innerHTML = '';
+          roster.forEach(m => {
+            const div = document.createElement('div');
+            div.innerHTML = `<label class="fl">${escapeHtml(m.role)}</label><input type="text" class="fi mono" data-phone-id="${escapeHtml(m.id)}" value="${escapeHtml(m.phone)}" />`;
+            wrap.appendChild(div);
+          });
+        }
+      });
+
+      document.getElementById('savePhonesBtn').addEventListener('click', () => {
+        document.querySelectorAll('[data-phone-id]').forEach(inp => {
+          const item = roster.find(r => r.id === inp.dataset.phoneId);
+          if (item && inp.value.trim()) item.phone = inp.value.trim();
+        });
+        Store.write('vg_audio_roster_v1', roster);
+        renderRoster();
+        document.getElementById('phoneEditorDrawer').style.display = 'none';
+        notify('Roster numbers saved offline');
+      });
+
+      document.querySelectorAll('#orderChips .q-chip').forEach(ch => {
+        ch.addEventListener('click', () => {
+          document.getElementById('orderTextInput').value = ch.dataset.order;
+        });
+      });
+
+      document.getElementById('logOrderBtn').addEventListener('click', () => {
+        const m = getSelectedMember();
+        const txt = document.getElementById('orderTextInput').value.trim();
+        if (!txt) { notify('Enter a tactical order first'); return; }
+        pushCommandLog('out', `TO ${m.role.toUpperCase()} (${m.phone})`, txt);
+        notify(`Logged order to ${m.role}`);
+      });
+
+      document.getElementById('smsOrderBtn').addEventListener('click', () => {
+        const m = getSelectedMember();
+        const txt = document.getElementById('orderTextInput').value.trim() || 'Hold position & report status.';
+        const packet = `[VANGUARD ORDER -> ${m.role}] ${txt}`;
+        copyClipboard(packet);
+        pushCommandLog('out', `SMS/COPY ${m.role.toUpperCase()}`, packet);
+        notify('Order copied & SMS intent triggered');
+        window.location.href = `sms:${m.phone}?body=${encodeURIComponent(packet)}`;
+      });
+
+      document.getElementById('logReplyBtn').addEventListener('click', () => {
+        const m = getSelectedMember();
+        const rep = document.getElementById('incomingReplyInput').value.trim();
+        if (!rep) { notify('Type incoming reply first'); return; }
+        pushCommandLog('in', `REPLY FROM ${m.role.toUpperCase()}`, rep);
+        document.getElementById('incomingReplyInput').value = '';
+        notify(`Reply logged from ${m.role}`);
+      });
+
+      document.getElementById('clearCommandLogBtn').addEventListener('click', () => {
+        cmdLogs = [];
+        Store.write('vg_audio_cmdlog_v1', cmdLogs);
+        renderCommandLog();
+        notify('Command log cleared');
+      });
+
+      renderRoster();
+      renderCommandLog();
+
+      // ====================================================================
+      // TAB 2: UNLOCKED LIVE GPS + OFFLINE MAP + DUAL-AUDIO S&R DECK
+      // ====================================================================
+      const topoCanvas = document.getElementById('topoCanvas');
+      const topoCtx = topoCanvas.getContext('2d');
+      let aimLat = null;
+      let aimLon = null;
+      let gpsWatchId = null;
+      let isWatchingGps = true;
+      let activeGpsModeLabel = 'UNLOCKED GRID';
+      let customGridLabel = 'Manual / Live GPS Ready';
+      let contourVariant = 0;
+
+      // Dual-Audio State
+      let baselineAudioState = {
+        loaded: false,
+        fileName: 'None',
+        objectUrl: null
+      };
+
+      let snrAudioState = {
+        loaded: false,
+        sourceLabel: 'None',
+        objectUrl: null,
+        durationSec: 0,
+        timestamp: ''
+      };
+
+      let mediaRecorder = null;
+      let recordedChunks = [];
+      let recStartTime = 0;
+      let activeMicStream = null;
+      const selectedCueTags = new Set();
+
+      function parseLatLon(raw) {
+        const clean = (raw || '').trim();
+        const match = clean.match(/(-?\d{1,2}\.\d+)\s*[,/\s]\s*(-?\d{1,3}\.\d+)/);
+        if (match) {
+          const lat = parseFloat(match[1]);
+          const lon = parseFloat(match[2]);
+          const ns = lat >= 0 ? 'N' : 'S';
+          const ew = lon >= 0 ? 'E' : 'W';
+          return { lat, lon, parsed: true, label: `${Math.abs(lat).toFixed(5)}°${ns}, ${Math.abs(lon).toFixed(5)}°${ew}` };
+        }
+        return { lat: aimLat, lon: aimLon, parsed: false, label: clean || 'FREE GRID / UNSET' };
+      }
+
+      function handleGpsSuccess(pos, announce) {
+        aimLat = Number(pos.coords.latitude.toFixed(5));
+        aimLon = Number(pos.coords.longitude.toFixed(5));
+        const acc = pos.coords.accuracy != null ? `±${Math.round(pos.coords.accuracy)}m` : '--';
+        const alt = pos.coords.altitude != null ? `${Math.round(pos.coords.altitude)}m` : 'N/A';
+        const hdg = pos.coords.heading != null && !Number.isNaN(pos.coords.heading) ? `${Math.round(pos.coords.heading)}°` : 'N/A';
+        const spd = pos.coords.speed != null ? `${(pos.coords.speed * 3.6).toFixed(1)}km/h` : '0.0km/h';
+
+        const ns = aimLat >= 0 ? 'N' : 'S';
+        const ew = aimLon >= 0 ? 'E' : 'W';
+        customGridLabel = `${Math.abs(aimLat).toFixed(5)}°${ns}, ${Math.abs(aimLon).toFixed(5)}°${ew}`;
+        activeGpsModeLabel = `LIVE GPS (${acc})`;
+
+        const gridInp = document.getElementById('gridCoordInput');
+        if (document.activeElement !== gridInp) {
+          gridInp.value = `${aimLat}, ${aimLon}`;
+        }
+        document.getElementById('sosGridInput').value = `${aimLat}, ${aimLon}`;
+        document.getElementById('gpsStatusBadge').className = 'badge b-emerald';
+        document.getElementById('gpsStatusBadge').textContent = `LIVE GPS ${acc}`;
+        document.getElementById('gpsFixReadout').textContent = `LIVE HARDWARE FIX: ${customGridLabel}`;
+        document.getElementById('gpsTelemetryMetrics').textContent = `ACC: ${acc} | ALT: ${alt} | HDG: ${hdg} | SPD: ${spd}`;
+
+        resizeAndDrawTopoMap();
+        refreshSosPacket();
+        if (announce) notify(`Live GPS: ${customGridLabel} (${acc})`);
+      }
+
+      function handleGpsError(err, announce) {
+        const codes = {
+          1: 'Location permission denied — type any Grid manually or enable Location permission.',
+          2: 'GPS signal unavailable — type any Grid manually or try near open sky.',
+          3: 'GPS fix timed out — type any Grid manually or tap Acquire Live GPS.'
+        };
+        const msg = (err && codes[err.code]) || 'GPS ready — type any Grid or coordinates freely.';
+        document.getElementById('gpsStatusBadge').className = 'badge b-amber';
+        document.getElementById('gpsStatusBadge').textContent = 'GRID UNLOCKED';
+        document.getElementById('gpsFixReadout').textContent = msg;
+        if (announce) notify(msg);
+      }
+
+      function acquireLiveGps(announce) {
+        if (!navigator.geolocation) {
+          document.getElementById('gpsFixReadout').textContent = 'Geolocation unsupported — type any Grid freely below.';
+          if (announce) notify('Geolocation unsupported — manual Grid unlocked');
+          return;
+        }
+        document.getElementById('gpsFixReadout').textContent = 'Reading local hardware GPS coordinates...';
+        navigator.geolocation.getCurrentPosition(
+          (p) => handleGpsSuccess(p, announce),
+          (e) => handleGpsError(e, announce),
+          { enableHighAccuracy: true, maximumAge: 0, timeout: 15000 }
+        );
+      }
+
+      function startWatchGps() {
+        if (!navigator.geolocation) return;
+        if (gpsWatchId !== null) {
+          navigator.geolocation.clearWatch(gpsWatchId);
+          gpsWatchId = null;
+        }
+        gpsWatchId = navigator.geolocation.watchPosition(
+          (p) => handleGpsSuccess(p, false),
+          (e) => handleGpsError(e, false),
+          { enableHighAccuracy: true, maximumAge: 2000, timeout: 15000 }
+        );
+      }
+
+      document.getElementById('deviceGpsBtn').addEventListener('click', () => acquireLiveGps(true));
+      document.getElementById('watchGpsBtn').addEventListener('click', (e) => {
+        isWatchingGps = !isWatchingGps;
+        if (isWatchingGps) {
+          e.target.textContent = 'Live Track: ON';
+          e.target.className = 'btn btn-cyan btn-sm';
+          startWatchGps();
+          notify('Continuous GPS tracking ON');
+        } else {
+          e.target.textContent = 'Live Track: OFF';
+          e.target.className = 'btn btn-slate btn-sm';
+          if (gpsWatchId !== null && navigator.geolocation) {
+            navigator.geolocation.clearWatch(gpsWatchId);
+            gpsWatchId = null;
+          }
+          notify('Continuous GPS tracking OFF — manual Grid unlocked');
+        }
+      });
+
+      function resizeAndDrawTopoMap() {
+        const rect = topoCanvas.getBoundingClientRect();
+        const w = Math.max(300, Math.floor(rect.width || 560));
+        const h = 225;
+        if (topoCanvas.width !== w || topoCanvas.height !== h) {
+          topoCanvas.width = w;
+          topoCanvas.height = h;
+        }
+        const ctx = topoCtx;
+        ctx.clearRect(0, 0, w, h);
+
+        const grad = ctx.createLinearGradient(0, 0, w, h);
+        grad.addColorStop(0, '#07111c');
+        grad.addColorStop(1, '#08111b');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.strokeStyle = 'rgba(56, 189, 248, 0.14)';
+        ctx.lineWidth = 1;
+        for (let gx = 1; gx < 10; gx++) {
+          ctx.beginPath();
+          ctx.moveTo((gx * w) / 10, 0);
+          ctx.lineTo((gx * w) / 10, h);
+          ctx.stroke();
+        }
+        for (let gy = 1; gy < 6; gy++) {
+          ctx.beginPath();
+          ctx.moveTo(0, (gy * h) / 6);
+          ctx.lineTo(w, (gy * h) / 6);
+          ctx.stroke();
+        }
+
+        const phase = contourVariant * 0.65;
+        for (let r = 1; r <= 6; r++) {
+          ctx.beginPath();
+          const radX = r * (w * 0.055);
+          const radY = r * (h * 0.065);
+          for (let a = 0; a <= Math.PI * 2 + 0.15; a += 0.15) {
+            const warp = Math.sin(a * 3 + r + phase) * (r * 2.1);
+            const px = w * 0.55 + (radX + warp) * Math.cos(a);
+            const py = h * 0.46 + (radY + warp * 0.7) * Math.sin(a);
+            if (a === 0) ctx.moveTo(px, py);
+            else ctx.lineTo(px, py);
+          }
+          ctx.closePath();
+          ctx.strokeStyle = 'rgba(16, 185, 129, 0.3)';
+          ctx.lineWidth = 1.1;
+          ctx.stroke();
+        }
+
+        // Covered Flank Route (Green)
+        ctx.strokeStyle = '#10b981';
+        ctx.lineWidth = 2.5;
+        ctx.setLineDash([7, 5]);
+        ctx.beginPath();
+        ctx.moveTo(w * 0.08, h * 0.8);
+        ctx.quadraticCurveTo(w * 0.28, h * 0.65, w * 0.44, h * 0.52);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillStyle = '#6ee7b7';
+        ctx.font = 'bold 10px monospace';
+        ctx.fillText('LEAST DANGEROUS: COVERED FLANK', w * 0.06, h * 0.92);
+
+        // Ambush / Choke Zone (Red)
+        ctx.fillStyle = 'rgba(239, 68, 68, 0.18)';
+        ctx.strokeStyle = '#ef4444';
+        ctx.fillRect(w * 0.62, h * 0.55, w * 0.28, h * 0.25);
+        ctx.strokeRect(w * 0.62, h * 0.55, w * 0.28, h * 0.25);
+        ctx.fillStyle = '#fca5a5';
+        ctx.fillText('MOST DANGEROUS: AMBUSH / CHOKE', w * 0.60, h * 0.88);
+
+        // Center Crosshair
+        const ax = w * 0.5;
+        const ay = h * 0.5;
+        ctx.strokeStyle = '#f59e0b';
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.arc(ax, ay, 11, 0, Math.PI * 2);
+        ctx.moveTo(ax - 17, ay);
+        ctx.lineTo(ax + 17, ay);
+        ctx.moveTo(ax, ay - 17);
+        ctx.lineTo(ax, ay + 17);
+        ctx.stroke();
+
+        document.getElementById('canvasGridReadout').textContent = `${activeGpsModeLabel}: ${customGridLabel}`;
+      }
+
+      topoCanvas.addEventListener('click', (e) => {
+        const rect = topoCanvas.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / Math.max(1, rect.width);
+        const ny = (e.clientY - rect.top) / Math.max(1, rect.height);
+        if (aimLat === null || aimLon === null) {
+          aimLat = Number(((0.5 - ny) * 0.05).toFixed(5));
+          aimLon = Number(((nx - 0.5) * 0.05).toFixed(5));
+        } else {
+          aimLat = Number((aimLat + (0.5 - ny) * 0.01).toFixed(5));
+          aimLon = Number((aimLon + (nx - 0.5) * 0.01).toFixed(5));
+        }
+        const ns = aimLat >= 0 ? 'N' : 'S';
+        const ew = aimLon >= 0 ? 'E' : 'W';
+        customGridLabel = `${Math.abs(aimLat).toFixed(5)}°${ns}, ${Math.abs(aimLon).toFixed(5)}°${ew}`;
+        document.getElementById('gridCoordInput').value = `${aimLat}, ${aimLon}`;
+        document.getElementById('sosGridInput').value = `${aimLat}, ${aimLon}`;
+        resizeAndDrawTopoMap();
+        refreshSosPacket();
+        notify(`Aimpoint updated: ${customGridLabel}`);
+      });
+
+      document.getElementById('gridCoordInput').addEventListener('input', (e) => {
+        const raw = e.target.value;
+        const p = parseLatLon(raw);
+        if (p.parsed) {
+          aimLat = p.lat;
+          aimLon = p.lon;
+        }
+        customGridLabel = p.label || 'FREE GRID';
+        document.getElementById('sosGridInput').value = raw.trim() || customGridLabel;
+        contourVariant++;
+        resizeAndDrawTopoMap();
+        refreshSosPacket();
+      });
+
+      document.getElementById('cycleTerrainStyleBtn').addEventListener('click', () => {
+        contourVariant = (contourVariant + 1) % 4;
+        resizeAndDrawTopoMap();
+        notify('Grid contour/schematic layer toggled');
+      });
+
+      // ====================================================================
+      // DUAL-AUDIO HANDLERS (SLOT 1: BASELINE FILE + SLOT 2: S&R CALL RECORD/PULL)
+      // ====================================================================
+      function updateAudioPairBadge() {
+        const badge = document.getElementById('audioPairStatusBadge');
+        if (baselineAudioState.loaded && snrAudioState.loaded) {
+          badge.className = 'badge b-emerald';
+          badge.textContent = 'PAIRED: BASELINE + S&R AUDIO';
+        } else if (snrAudioState.loaded) {
+          badge.className = 'badge b-cyan';
+          badge.textContent = 'S&R CALL AUDIO LOADED';
+        } else if (baselineAudioState.loaded) {
+          badge.className = 'badge b-amber';
+          badge.textContent = 'BASELINE LOADED • AWAITING S&R CALL';
+        } else {
+          badge.className = 'badge b-cyan';
+          badge.textContent = 'AUDIO DECK READY';
+        }
+      }
+
+      document.getElementById('showBaselineScriptBtn').addEventListener('click', () => {
+        const box = document.getElementById('baselineScriptBox');
+        box.style.display = box.style.display === 'none' ? 'block' : 'none';
+      });
+
+      document.getElementById('baselineAudioFileInput').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        if (baselineAudioState.objectUrl) {
+          try { URL.revokeObjectURL(baselineAudioState.objectUrl); } catch (err) {}
+        }
+        const url = URL.createObjectURL(file);
+        baselineAudioState = {
+          loaded: true,
+          fileName: file.name,
+          objectUrl: url
+        };
+        const player = document.getElementById('baselineAudioPlayer');
+        player.src = url;
+        player.style.display = 'block';
+        const bBadge = document.getElementById('baselineFileBadge');
+        bBadge.className = 'badge b-emerald';
+        bBadge.textContent = `LOADED: ${file.name.slice(0, 18)}`;
+        updateAudioPairBadge();
+        runDeterministicAudioReport();
+        notify(`Baseline S&R/Intel Audio loaded: ${file.name}`);
+      });
+
+      document.getElementById('startAudioRecBtn').addEventListener('click', async () => {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
+          notify('Live microphone recording unavailable in this browser — pull a saved audio file below');
+          return;
+        }
+        try {
+          activeMicStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          recordedChunks = [];
+          mediaRecorder = new MediaRecorder(activeMicStream);
+          mediaRecorder.ondataavailable = (ev) => {
+            if (ev.data && ev.data.size > 0) recordedChunks.push(ev.data);
+          };
+          mediaRecorder.onstop = () => {
+            const blob = new Blob(recordedChunks, { type: mediaRecorder.mimeType || 'audio/webm' });
+            const url = URL.createObjectURL(blob);
+            const dur = Math.max(1, Math.round((Date.now() - recStartTime) / 1000));
+            snrAudioState = {
+              loaded: true,
+              sourceLabel: `Recorded S&R Call (${dur}s)`,
+              objectUrl: url,
+              durationSec: dur,
+              timestamp: stampTime()
+            };
+            const player = document.getElementById('snrAudioPlayer');
+            player.src = url;
+            player.style.display = 'block';
+
+            const dl = document.getElementById('downloadSnrAudioBtn');
+            dl.href = url;
+            dl.download = `SNR_Call_${stampTime().replace(/:/g, '')}.webm`;
+            dl.style.pointerEvents = 'auto';
+            dl.style.opacity = '1';
+
+            const rBadge = document.getElementById('snrRecBadge');
+            rBadge.className = 'badge b-emerald';
+            rBadge.textContent = `SAVED (${dur}s)`;
+
+            if (activeMicStream) {
+              activeMicStream.getTracks().forEach(t => t.stop());
+              activeMicStream = null;
+            }
+            updateAudioPairBadge();
+            runDeterministicAudioReport();
+            notify(`S&R Call recorded & paired (${dur}s)`);
+          };
+          recStartTime = Date.now();
+          mediaRecorder.start();
+          document.getElementById('startAudioRecBtn').disabled = true;
+          document.getElementById('stopAudioRecBtn').disabled = false;
+          const rBadge = document.getElementById('snrRecBadge');
+          rBadge.className = 'badge b-crimson';
+          rBadge.textContent = 'RECORDING LIVE...';
+          notify('Recording S&R Team voice report...');
+        } catch (err) {
+          notify('Microphone permission blocked — use Pull Recorded S&R Call Audio File below');
+        }
+      });
+
+      document.getElementById('stopAudioRecBtn').addEventListener('click', () => {
+        if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+          mediaRecorder.stop();
+        }
+        document.getElementById('startAudioRecBtn').disabled = false;
+        document.getElementById('stopAudioRecBtn').disabled = true;
+      });
+
+      document.getElementById('snrCallFileInput').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const url = URL.createObjectURL(file);
+        snrAudioState = {
+          loaded: true,
+          sourceLabel: `Imported Call File (${file.name})`,
+          objectUrl: url,
+          durationSec: 0,
+          timestamp: stampTime()
+        };
+        const player = document.getElementById('snrAudioPlayer');
+        player.src = url;
+        player.style.display = 'block';
+
+        const dl = document.getElementById('downloadSnrAudioBtn');
+        dl.href = url;
+        dl.download = file.name;
+        dl.style.pointerEvents = 'auto';
+        dl.style.opacity = '1';
+
+        const rBadge = document.getElementById('snrRecBadge');
+        rBadge.className = 'badge b-emerald';
+        rBadge.textContent = 'CALL FILE PULLED';
+
+        updateAudioPairBadge();
+        runDeterministicAudioReport();
+        notify(`S&R Call Audio pulled: ${file.name}`);
+      });
+
+      // Cue Tag Selection Chips
+      document.querySelectorAll('#snrCueChips .q-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          const cue = chip.dataset.cue;
+          if (selectedCueTags.has(cue)) {
+            selectedCueTags.delete(cue);
+            chip.classList.remove('active-cue');
+          } else {
+            selectedCueTags.add(cue);
+            chip.classList.add('active-cue');
+          }
+          runDeterministicAudioReport();
+        });
+      });
+
+      // ====================================================================
+      // DETERMINISTIC S&R REPORT, ROUTE, AMBUSH, ADVANTAGE & 5D/BOS ENGINE
+      // ====================================================================
+      function resolveTerrainCategory(combinedText) {
+        const manual = document.getElementById('terrainTypeSelect').value;
+        if (manual !== 'AUTO') return manual;
+        const lower = combinedText.toLowerCase();
+        if (/\b(river|nallah|nala|nullah|culvert|bridge|stream|water|ford)\b/.test(lower)) return 'RIVER_CULVERT';
+        if (/\b(mountain|ridge|crest|hill|saddle|slope|cliff|spur|high ground)\b/.test(lower)) return 'MOUNTAIN_RIDGE';
+        if (/\b(forest|tree|trees|foliage|canopy|jungle|woods|bush|shrub)\b/.test(lower)) return 'FOREST_VEGETATION';
+        if (/\b(building|compound|room|corridor|street|alley|gate|wall|urban|house)\b/.test(lower)) return 'URBAN_CORRIDOR';
+        if (/\b(night|dark|low-light|blackout|thermal)\b/.test(lower)) return 'LOW_LIGHT';
+        return 'OPEN_FIELD';
+      }
+
+      const SECTOR_DOCTRINE = {
+        MOUNTAIN_RIDGE: {
+          title: 'Mountain Ridge / High Ground & Saddle Sector',
+          mostDangerous: 'Exposed skyline crests, narrow mountain saddles, and open approach tracks dominated by upper ridge OPs.',
+          leastDangerous: 'Shadowed rocky spurs below the skyline, boulder-strewn dead-ground folds, and reverse-slope flank approaches.',
+          ambushPoints: 'Narrow ridge saddles, switchback bends, and rocky bottlenecks overlooking valley approaches.',
+          enemyAdvantages: 'Plunging observation and long-range fields of fire from upper crests; reverse-slope concealment behind ridgelines.',
+          friendlyAdvantages: 'Dead-ground rock folds shield lateral movement; seizing flanking high ground dominates enemy saddles from above.',
+          pirs: 'Confirm reverse-slope enemy strength, skyline OP positions, and rockfall/IED triggers along saddle trails.',
+          action5D: '<strong>Detect:</strong> Forward S&R scouts probe lateral spurs to spot reverse-slope defenders. • <strong>Deter:</strong> Stay off skyline crests. • <strong>Deny:</strong> Bypass narrow saddles. • <strong>Deliver:</strong> Establish flank overwatch on dominating crags. • <strong>Destroy:</strong> Roll up defenses from higher flank elevation.',
+          bos: {
+            c2: 'Sheltered on the reverse slope just below the main ridgeline.',
+            isr: 'Camouflaged among skyline boulders overlooking valley approaches.',
+            maneuver: 'Uses lateral rock folds and reverse-slope trails to reinforce saddles.',
+            firepower: 'Sited in rocky sangars covering narrow saddles and switchbacks.',
+            logistics: 'Stored in rock caves and reverse-slope hollows.',
+            comms: 'Line-of-sight relays placed briefly on high crags then withdrawn.'
+          }
+        },
+        RIVER_CULVERT: {
+          title: 'River / Nallah / Bridge & Culvert Sector',
+          mostDangerous: 'Bridges, culverts, narrow bends, and open sandbars with zero bank cover.',
+          leastDangerous: 'Covered, vegetated crossing points away from bridges/culverts screened by near- and far-bank S&R overwatch.',
+          ambushPoints: 'Inside/adjacent to culverts, bridge abutments, and high-bank bends where water/terrain canalizes movement.',
+          enemyAdvantages: 'Canalized choke geometry forces friendly movement into pre-sighted crossfire and IED/mine zones.',
+          friendlyAdvantages: 'Dense bank vegetation and winding nallah cuts provide masked lateral approach once bank overwatch is established.',
+          pirs: 'Inspect culverts/bridges for IEDs and tripwires, verify far-bank OPs, and confirm covered exit routes.',
+          action5D: '<strong>Detect:</strong> S&R scouts inspect crossing approaches and banks first. • <strong>Deter:</strong> Mask crossing timing. • <strong>Deny:</strong> Avoid predictable bridges/culverts. • <strong>Deliver:</strong> Lock down near and far banks with overwatch. • <strong>Destroy:</strong> Neutralize bank ambushers before crossing.',
+          bos: {
+            c2: 'Positioned on elevated bank terraces overlooking the water obstacle.',
+            isr: 'Hidden in dense bank foliage watching approaches to bridges/culverts.',
+            maneuver: 'Uses winding bank scrub to flank units halted at the obstacle.',
+            firepower: 'Interlocking crossfire sited on both banks aimed at the crossing choke.',
+            logistics: 'Concealed in deep bank gullies and riverside brush.',
+            comms: 'Masked inside deep bank cuts and foliage.'
+          }
+        },
+        FOREST_VEGETATION: {
+          title: 'Forest / Dense Foliage & Canopy Sector',
+          mostDangerous: 'Open sunlit clearings, well-worn jungle/forest footpaths, and narrow vegetated defiles.',
+          leastDangerous: 'Deep shadowed tree-line flanks, dispersed off-trail movement under continuous canopy, and S&R-screened lateral lanes.',
+          ambushPoints: 'Edges of clearings, trail junctions, and thick root-ball undergrowth within 15–40m of paths.',
+          enemyAdvantages: 'Thick multi-tier foliage conceals close-range ambushers and masks signatures from aerial/overhead observation.',
+          friendlyAdvantages: 'Continuous canopy breaks enemy drone/aerial ISR; dispersed flanking off-trail bypasses trail-bound traps.',
+          pirs: 'Confirm concealed spotters in dense foliage edges, check trail chokepoints for tripwires, and verify lateral bypass lanes.',
+          action5D: '<strong>Detect:</strong> Forward S&R scouts scan foliage edges and shadows with optics before advancing. • <strong>Deter:</strong> Enforce strict light, glint, and noise discipline. • <strong>Deny:</strong> Refuse well-worn trails and clearings. • <strong>Deliver:</strong> Establish flank overwatch covering treeline edges. • <strong>Destroy:</strong> Neutralize concealed threats from flanked cover.',
+          bos: {
+            c2: 'Camouflaged beneath thick multi-tier canopy masked from overhead ISR.',
+            isr: 'Concealed spotters in foliage edges and elevated tree forks watching clearings.',
+            maneuver: 'Uses continuous tree lines and shadowed undergrowth to infiltrate or flank.',
+            firepower: 'Hidden behind thick trunks, root mounds, and dense scrub covering paths.',
+            logistics: 'Caches concealed in thick undergrowth or camouflaged hollows.',
+            comms: 'Low-power burst radios masked under heavy foliage canopy.'
+          }
+        },
+        URBAN_CORRIDOR: {
+          title: 'Built-Up / Urban / Compound & Structure Sector',
+          mostDangerous: 'Center of doorways/gates (fatal funnels), open courtyards, sunlit windows, and straight street intersections.',
+          leastDangerous: 'Shadowed exterior wall lines, hard masonry corners out of window glare, and S&R-screened flank breaches.',
+          ambushPoints: '90° blind interior corners beside doorways, opposite upper windows, stairwells, and compound gates.',
+          enemyAdvantages: 'Hard ballistic masonry cover, elevated window overwatch, and pre-set doorway/corridor traps.',
+          friendlyAdvantages: 'Solid structural corners shield flanking teams; simultaneous multi-angle isolation denies enemy lateral escape.',
+          pirs: 'Verify personnel behind blind 90° corners, check opposite windows/rooftops, and confirm secondary exits.',
+          action5D: '<strong>Detect:</strong> Pie doorways and scan elevated windows from shadow before entry. • <strong>Deter:</strong> Control exits and exterior angles simultaneously. • <strong>Deny:</strong> Never pause in doorways or open courtyards. • <strong>Deliver:</strong> Suppress elevated apertures if contacted. • <strong>Destroy:</strong> Isolate and clear room-by-room from flanked cover.',
+          bos: {
+            c2: 'Located inside lower-level masonry rooms shielded from direct sightlines.',
+            isr: 'Upper-story windows, rooftops, and door gaps watching exterior approaches.',
+            maneuver: 'Uses interconnected rooms, hallways, and alleys to shift positions rapidly.',
+            firepower: 'Loopholes in concrete walls, recessed windows, and hard corners covering entries.',
+            logistics: 'Stored in ground-floor rooms, closets, or walled outbuildings.',
+            comms: 'Antennas blended into roof structures and local wired links.'
+          }
+        },
+        OPEN_FIELD: {
+          title: 'Open Field / Valley / Clearing Sector',
+          mostDangerous: 'Center of the open clearing, skylined bunds/embankments, and linear daylight crossings.',
+          leastDangerous: 'Flanking treeline shadows, drainage ditches along field margins, and overwatch-screened perimeter bounds.',
+          ambushPoints: 'Far perimeter tree edges, culverts along field bunds, and isolated compounds watching open ground.',
+          enemyAdvantages: 'Unobstructed long-range observation and fields of fire across open ground from concealed perimeter edges.',
+          friendlyAdvantages: 'Perimeter drainage ditches and flanking cover lines allow masked encirclement without crossing the open center.',
+          pirs: 'Identify hidden observers along far perimeter edges, check open ground for mines/wires, and locate flanking cover.',
+          action5D: '<strong>Detect:</strong> S&R scouts scan far perimeter edges with magnified optics first. • <strong>Deter:</strong> Zero optic glint or skyline silhouette. • <strong>Deny:</strong> Refuse linear daylight crossings. • <strong>Deliver:</strong> Establish support-by-fire on perimeter flanks. • <strong>Destroy:</strong> Neutralize perimeter OPs prior to main crossing.',
+          bos: {
+            c2: 'Positioned inside compounds or tree groves behind the perimeter edge.',
+            isr: 'Concealed along field embankments, hedges, and perimeter structures.',
+            maneuver: 'Uses perimeter ditches and treelines to flank units caught in the open.',
+            firepower: 'Long-range weapons sited along perimeter edges covering the open expanse.',
+            logistics: 'Staged inside rear structures or tree lines behind cover.',
+            comms: 'Relay nodes tucked inside perimeter structures out of view.'
+          }
+        },
+        LOW_LIGHT: {
+          title: 'Low-Light / Night Concealment Sector',
+          mostDangerous: 'Illuminated doorways, streetlights, open skyline silhouettes, and unshielded light/screen glare.',
+          leastDangerous: 'Deep unlit shadow corridors, canopy-masked flanks, and slow acoustic-screened bounds.',
+          ambushPoints: 'Transitions between dark shadow and illuminated choke points or skyline crests.',
+          enemyAdvantages: 'Darkness masks stationary ambushes while exposing any friendly white-light flash or thermal silhouette.',
+          friendlyAdvantages: 'Strict light/noise discipline and passive night optics allow undetected flanking through deep shadow.',
+          pirs: 'Detect enemy thermal/IR signatures, tripwires, and listening posts along dark approaches.',
+          action5D: '<strong>Detect:</strong> Passive night observation and acoustic listening halts. • <strong>Deter:</strong> Zero white light or RF emissions. • <strong>Deny:</strong> Avoid illuminated corridors and skylines. • <strong>Deliver:</strong> Coordinated night fires only on confirmed targets. • <strong>Destroy:</strong> Rapid close-range neutralization.',
+          bos: {
+            c2: 'Blacked-out positions with zero light leakage.',
+            isr: 'Listening posts and passive night-vision sentries along dark approaches.',
+            maneuver: 'Nocturnal infiltration along shadowed terrain and unlit flanks.',
+            firepower: 'Pre-registered fixed lines covering illuminated choke points.',
+            logistics: 'Night-only resupply movement along masked routes.',
+            comms: 'Short encrypted burst transmissions and visual/tactile signals.'
+          }
+        }
+      };
+
+      function runDeterministicAudioReport() {
+        const grid = (document.getElementById('gridCoordInput').value || customGridLabel || 'Unlocked Grid').trim();
+        const cuesArr = Array.from(selectedCueTags);
+        const sVal = document.getElementById('saluteS').value.trim();
+        const aVal = document.getElementById('saluteA').value.trim();
+        const lVal = document.getElementById('saluteL').value.trim();
+        const uVal = document.getElementById('saluteU').value.trim();
+        const tVal = document.getElementById('saluteT').value.trim();
+        const eVal = document.getElementById('saluteE').value.trim();
+        const freeNotes = document.getElementById('freeIntelInput').value.trim();
+
+        const combined = [cuesArr.join(' '), freeNotes, sVal, aVal, lVal, uVal, tVal, eVal].filter(Boolean).join(' ');
+        const catKey = resolveTerrainCategory(combined);
+        const doc = SECTOR_DOCTRINE[catKey] || SECTOR_DOCTRINE.OPEN_FIELD;
+
+        const lower = combined.toLowerCase();
+        const hasThreat = /\b(ambush|ied|mine|tripwire|sniper|lmg|rpg|hostile|contact|trap|kill zone|choke|culvert)\b/.test(lower);
+        const hasClear = /\b(clear|no contact|safe)\b/.test(lower) && !hasThreat;
+
+        const banner = document.getElementById('terrainVerdictBanner');
+        if (hasThreat) {
+          banner.className = 'verdict-box nogo';
+          banner.textContent = `THREAT / CHOKE INDICATORS IN S&R REPORT (${doc.title.toUpperCase()} @ ${grid}): Avoid ambush/choke points; use least dangerous flank.`;
+        } else if (hasClear) {
+          banner.className = 'verdict-box go';
+          banner.textContent = `S&R REPORT CLEAR (${doc.title.toUpperCase()} @ ${grid}): Covered entry route and 5D/BOS posture verified.`;
+        } else {
+          banner.className = 'verdict-box go';
+          banner.textContent = `PAIRED AUDIO & S&R ANALYSIS READY (${doc.title.toUpperCase()} @ ${grid}): Routes, ambush points, advantages & BOS mapped.`;
+        }
+
+        const audioStatusSummary = `
+          <strong>Baseline Audio File:</strong> ${baselineAudioState.loaded ? escapeHtml(baselineAudioState.fileName) : 'Not loaded yet (Load saved phone baseline audio in Slot 1)'}<br/>
+          <strong>S&amp;R Team Call Audio:</strong> ${snrAudioState.loaded ? `${escapeHtml(snrAudioState.sourceLabel)} @ ${escapeHtml(snrAudioState.timestamp)}` : 'Not recorded/loaded yet (Record or pull S&R call in Slot 2)'}
+        `;
+
+        const saluteLine = [
+          sVal ? `S:${sVal}` : '',
+          aVal ? `A:${aVal}` : '',
+          lVal ? `L:${lVal}` : '',
+          uVal ? `U:${uVal}` : '',
+          tVal ? `T:${tVal}` : '',
+          eVal ? `E:${eVal}` : ''
+        ].filter(Boolean).join(' | ');
+
+        document.getElementById('terrainAnalysisOutput').innerHTML = `
+          <div class="r-block emerald">
+            <div class="r-title" style="color: #6ee7b7;">1. Paired Audio &amp; S&amp;R Ground Report (${escapeHtml(doc.title)})</div>
+            <div class="r-body">
+              <strong>Grid / Coordinates:</strong> <strong>${escapeHtml(grid)}</strong><br/>
+              ${audioStatusSummary}
+              ${cuesArr.length ? `<br/><strong>Selected Voice Cue Tags:</strong> <span style="color:#67e8f9;">${escapeHtml(cuesArr.join(' • '))}</span>` : ''}
+              ${saluteLine ? `<br/><strong>SALUTE:</strong> ${escapeHtml(saluteLine)}` : ''}
+              ${freeNotes ? `<br/><strong>Spoken S&amp;R Summary:</strong> ${escapeHtml(freeNotes)}` : ''}
+            </div>
+          </div>
+
+          <div class="r-block crimson">
+            <div class="r-title" style="color: #fca5a5;">2. Most Dangerous vs. Least Dangerous Routes &amp; Ambush Points</div>
+            <div class="mini-grid">
+              <div class="m-box" style="border-color: rgba(239,68,68,0.5);">
+                <div class="m-lbl" style="color: #fca5a5;">MOST DANGEROUS ROUTES (AVOID)</div>
+                <div class="m-val">${escapeHtml(doc.mostDangerous)}</div>
+              </div>
+              <div class="m-box" style="border-color: rgba(16,185,129,0.5);">
+                <div class="m-lbl" style="color: #6ee7b7;">LEAST DANGEROUS ROUTES (SF ENTRY)</div>
+                <div class="m-val">${escapeHtml(doc.leastDangerous)}</div>
+              </div>
+            </div>
+            <div class="m-box" style="margin-top:6px; border-color: rgba(245,158,11,0.45);">
+              <div class="m-lbl" style="color: #fcd34d;">PROBABLE AMBUSH &amp; TRAP POINTS</div>
+              <div class="m-val">${escapeHtml(doc.ambushPoints)}</div>
+            </div>
+          </div>
+
+          <div class="r-block">
+            <div class="r-title">3. Terrain Advantages: Enemy vs. Friendly Forces</div>
+            <div class="mini-grid">
+              <div class="m-box" style="border-color: rgba(239,68,68,0.45);">
+                <div class="m-lbl" style="color: #fca5a5;">ENEMY TERRAIN ADVANTAGES</div>
+                <div class="m-val">${escapeHtml(doc.enemyAdvantages)}</div>
+              </div>
+              <div class="m-box" style="border-color: rgba(6,182,212,0.45);">
+                <div class="m-lbl" style="color: #67e8f9;">FRIENDLY TERRAIN ADVANTAGES</div>
+                <div class="m-val">${escapeHtml(doc.friendlyAdvantages)}</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="r-block amber">
+            <div class="r-title" style="color: #fcd34d;">4. Derived Intelligence Gaps (PIRs)</div>
+            <div class="r-body">${escapeHtml(doc.pirs)}</div>
+          </div>
+
+          <div class="r-block violet">
+            <div class="r-title" style="color: #c4b5fd;">5. Holistic KM 5D Action Prescription (Detect • Deter • Deny • Deliver • Destroy)</div>
+            <div class="r-body">${doc.action5D}</div>
+          </div>
+
+          <div class="r-block amber">
+            <div class="r-title" style="color: #fcd34d;">6. Enemy BOS Concealment &amp; Deployment (${escapeHtml(doc.title)})</div>
+            <div class="mini-grid">
+              <div class="m-box"><div class="m-lbl">ENEMY C2 / TACTICAL CONTROL</div><div class="m-val">${escapeHtml(doc.bos.c2)}</div></div>
+              <div class="m-box"><div class="m-lbl">ENEMY ISR &amp; OBSERVATION</div><div class="m-val">${escapeHtml(doc.bos.isr)}</div></div>
+              <div class="m-box"><div class="m-lbl">ENEMY TACTICS &amp; MANEUVER</div><div class="m-val">${escapeHtml(doc.bos.maneuver)}</div></div>
+              <div class="m-box"><div class="m-lbl">ENEMY FIREPOWER</div><div class="m-val">${escapeHtml(doc.bos.firepower)}</div></div>
+              <div class="m-box"><div class="m-lbl">ENEMY LOGISTICS &amp; CACHES</div><div class="m-val">${escapeHtml(doc.bos.logistics)}</div></div>
+              <div class="m-box"><div class="m-lbl">ENEMY COMMUNICATIONS</div><div class="m-val">${escapeHtml(doc.bos.comms)}</div></div>
+            </div>
+          </div>
+        `;
+      }
+
+      document.getElementById('terrainTypeSelect').addEventListener('change', runDeterministicAudioReport);
+      document.getElementById('runOfflineTerrainBtn').addEventListener('click', () => {
+        runDeterministicAudioReport();
+        notify('Paired Audio & 5D / BOS analysis updated');
+      });
+
+      document.getElementById('pushGapsToSnrBtn').addEventListener('click', () => {
+        runDeterministicAudioReport();
+        const grid = (document.getElementById('gridCoordInput').value || customGridLabel).trim();
+        const cuesArr = Array.from(selectedCueTags);
+        const freeNotes = document.getElementById('freeIntelInput').value.trim();
+        const summary = `${snrAudioState.loaded ? `[${snrAudioState.sourceLabel}] ` : ''}${freeNotes || cuesArr.join(', ') || 'S&R sector report'} @ ${grid}`;
+
+        snrLogs.push({
+          kind: 'in',
+          tag: snrAudioState.loaded ? 'PAIRED S&R CALL AUDIO' : 'S&R REPORT LOGGED',
+          text: summary,
+          time: stampTime(),
+          audioUrl: snrAudioState.objectUrl || null
+        });
+        Store.write('vg_audio_snr_v1', snrLogs.map(x => ({ kind: x.kind, tag: x.tag, text: x.text, time: x.time })));
+        renderSnrLog();
+
+        document.getElementById('snrTaskInput').value = `Verify least dangerous flank route & screen ambush points at ${grid}; confirm GO/HOLD/NO-GO.`;
+        document.querySelector('.nav-tab[data-tab="tab-snr"]').click();
+        notify('Paired S&R audio report archived in Tab 3');
+      });
+
+      acquireLiveGps(false);
+      startWatchGps();
+      runDeterministicAudioReport();
+
+      // ====================================================================
+      // TAB 3: S&R AUDIO LOG, VERDICTS & INGRESS CHECKLIST
+      // ====================================================================
+      let snrLogs = Store.read('vg_audio_snr_v1', [
+        { kind: 'out', tag: 'S&R INIT', text: 'Forward S&R audio & verdict archive armed offline.', time: stampTime() }
+      ]);
+
+      const ingressChecks = [
+        'Primary & Alternate Egress routes verified on offline schematic/contour map',
+        'Emergency Rally Point (ERP) coordinates & recognition signal briefed',
+        'Forward S&R scout screen positioned ahead of main element',
+        'Choke points, culverts, and ambush zones treated with standoff & flank rules',
+        'EMCON (light, sound, and RF discipline) confirmed before movement'
+      ];
+
+      function renderIngressChecklist() {
+        const box = document.getElementById('ingressChecklistBox');
+        box.innerHTML = '';
+        ingressChecks.forEach((txt, i) => {
+          const lbl = document.createElement('label');
+          lbl.className = 'check-row';
+          lbl.innerHTML = `<input type="checkbox" ${i < 3 ? 'checked' : ''} /><span>${escapeHtml(txt)}</span>`;
+          box.appendChild(lbl);
+        });
+      }
+      renderIngressChecklist();
+
+      function renderSnrLog() {
+        const box = document.getElementById('snrLogStream');
+        box.innerHTML = '';
+        snrLogs.slice().reverse().forEach(item => {
+          const row = document.createElement('div');
+          row.className = `log-row ${item.kind}`;
+          const audioHtml = item.audioUrl
+            ? `<audio controls src="${item.audioUrl}" style="width:100%; height:32px; margin-top:6px;"></audio>`
+            : '';
+          row.innerHTML = `<div class="log-meta"><span>${escapeHtml(item.tag)}</span><span>${escapeHtml(item.time)}</span></div><div>${escapeHtml(item.text)}</div>${audioHtml}`;
+          box.appendChild(row);
+        });
+      }
+      renderSnrLog();
+
+      function recordSnrVerdict(verdict) {
+        const note = document.getElementById('snrReportNoteInput').value.trim() || document.getElementById('snrTaskInput').value.trim();
+        const banner = document.getElementById('snrVerdictBanner');
+        const badge = document.getElementById('snrBannerBadge');
+        const attachedAudio = snrAudioState.objectUrl || null;
+
+        if (verdict === 'GO') {
+          banner.className = 'verdict-box go';
+          badge.className = 'badge b-emerald';
+          badge.textContent = 'VERDICT: GO';
+          banner.textContent = `S&R VERDICT: GO — Entry pathway clear. (${note})`;
+          snrLogs.push({ kind: 'out', tag: 'VERDICT: GO', text: note, time: stampTime(), audioUrl: attachedAudio });
+        } else if (verdict === 'HOLD') {
+          banner.className = 'verdict-box';
+          badge.className = 'badge b-amber';
+          badge.textContent = 'VERDICT: HOLD';
+          banner.textContent = `S&R VERDICT: HOLD — Maintain concealed overwatch. (${note})`;
+          snrLogs.push({ kind: 'in', tag: 'VERDICT: HOLD', text: note, time: stampTime(), audioUrl: attachedAudio });
+        } else {
+          banner.className = 'verdict-box nogo';
+          badge.className = 'badge b-crimson';
+          badge.textContent = 'VERDICT: NO-GO';
+          banner.textContent = `S&R VERDICT: NO-GO — Bypass / shift to Alternate Egress. (${note})`;
+          snrLogs.push({ kind: 'warn', tag: 'VERDICT: NO-GO', text: note, time: stampTime(), audioUrl: attachedAudio });
+        }
+        Store.write('vg_audio_snr_v1', snrLogs.map(x => ({ kind: x.kind, tag: x.tag, text: x.text, time: x.time })));
+        renderSnrLog();
+        notify(`S&R Verdict recorded: ${verdict}`);
+      }
+
+      document.getElementById('dispatchSnrTaskBtn').addEventListener('click', () => {
+        const t = document.getElementById('snrTaskInput').value.trim();
+        snrLogs.push({ kind: 'out', tag: 'S&R TASK DISPATCHED', text: t, time: stampTime() });
+        Store.write('vg_audio_snr_v1', snrLogs.map(x => ({ kind: x.kind, tag: x.tag, text: x.text, time: x.time })));
+        renderSnrLog();
+        notify('S&R task logged');
+      });
+      document.getElementById('verdictGoBtn').addEventListener('click', () => recordSnrVerdict('GO'));
+      document.getElementById('verdictHoldBtn').addEventListener('click', () => recordSnrVerdict('HOLD'));
+      document.getElementById('verdictNoGoBtn').addEventListener('click', () => recordSnrVerdict('NO-GO'));
+
+      // ====================================================================
+      // TAB 4: 5D & BOS INTEL
+      // ====================================================================
+      function render5dBosTab() {
+        const intent = document.getElementById('enemyIntentInput').value.trim();
+        const deception = document.getElementById('deceptionCluesInput').value.trim();
+        const pir = document.getElementById('pirFocusInput').value.trim();
+
+        document.getElementById('intel5dBosOutput').innerHTML = `
+          <div class="r-block crimson">
+            <div class="r-title" style="color: #fca5a5;">Enemy Intent, MLCOA &amp; Counter-Deception Check</div>
+            <div class="r-body">
+              <strong>Enemy Intent / MLCOA:</strong> ${escapeHtml(intent)}<br/>
+              <strong>Deception Check:</strong> ${escapeHtml(deception)} — Cross-check S&amp;R voice reports and baseline terminology before committing.
+            </div>
+          </div>
+          <div class="r-block cyan">
+            <div class="r-title">PIRs &amp; Coordinated Tasking Plan</div>
+            <div class="r-body">
+              <strong>PIRs:</strong> ${escapeHtml(pir)}<br/>
+              <strong>Tasking Sync:</strong> Deep Forward C2 &amp; S&amp;R scouts probe ahead; Forward C2 coordinates maneuver/fires; Base C2 coordinates ISR, QRT &amp; CASEVAC.
+            </div>
+          </div>
+          <div class="r-block emerald">
+            <div class="r-title" style="color: #6ee7b7;">KM 5D vs. Reverse 5D &amp; BOS Assessment</div>
+            <div class="r-body">
+              <strong>5D (Detect, Deter, Deny, Deliver, Destroy):</strong> Pre-empt hazards through early S&amp;R audio recon, avoid predictable ambush funnels, and strike from covered flanks.<br/>
+              <strong>BOS:</strong> Synchronizes Intelligence, Maneuver, Firepower, Mobility/Counter-Mobility, C2, and CSS/Sustainment completely offline.
+            </div>
+          </div>
+        `;
+      }
+
+      document.getElementById('generate5dBosBtn').addEventListener('click', () => {
+        render5dBosTab();
+        notify('5D & BOS Intel estimate generated offline');
+      });
+      render5dBosTab();
+
+      // ====================================================================
+      // TAB 5: CRISIS SOS (MORSE AUDIO + STROBE + DISTRESS PACKET)
+      // ====================================================================
+      function refreshSosPacket() {
+        const g = (document.getElementById('sosGridInput').value || customGridLabel || 'Unlocked Grid').trim();
+        const s = document.getElementById('sosSituationInput').value.trim();
+        const pkt = `SOS DISTRESS // GRID: ${g} // TIME: ${stampTime()} // SIT: ${s} // MODE: OFFLINE AIR-GAPPED`;
+        document.getElementById('sosPacketPreview').innerHTML = `<div class="log-row warn"><div class="log-meta"><span>DISTRESS PACKET</span><span>${stampTime()}</span></div><div>${escapeHtml(pkt)}</div></div>`;
+        return pkt;
+      }
+      refreshSosPacket();
+
+      document.getElementById('sosGridInput').addEventListener('input', refreshSosPacket);
+      document.getElementById('sosSituationInput').addEventListener('input', refreshSosPacket);
+
+      document.getElementById('copySosPacketBtn').addEventListener('click', () => {
+        const pkt = refreshSosPacket();
+        copyClipboard(pkt);
+        notify('SOS distress packet copied to clipboard');
+      });
+
+      let morseTimer = null;
+      let audioCtx = null;
+      document.getElementById('toggleMorseBtn').addEventListener('click', () => {
+        if (morseTimer) {
+          clearInterval(morseTimer);
+          morseTimer = null;
+          notify('Morse SOS audio stopped');
+          return;
+        }
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          audioCtx = audioCtx || new Ctx();
+          const playTone = (dur) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.value = 740;
+            gain.gain.value = 0.14;
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start();
+            setTimeout(() => osc.stop(), dur);
+          };
+          let step = 0;
+          const pattern = [120, 120, 120, 320, 320, 320, 120, 120, 120, 650];
+          morseTimer = setInterval(() => {
+            playTone(pattern[step % pattern.length]);
+            step++;
+          }, 360);
+          notify('Morse SOS audio beacon running (Tap again to stop)');
+        } catch (e) {
+          notify('Web Audio unavailable on this device');
+        }
+      });
+
+      let strobeTimer = null;
+      let strobeOn = false;
+      document.getElementById('toggleStrobeBtn').addEventListener('click', () => {
+        if (strobeTimer) {
+          clearInterval(strobeTimer);
+          strobeTimer = null;
+          strobeOn = false;
+          document.body.style.backgroundColor = '';
+          notify('Visual strobe stopped');
+          return;
+        }
+        strobeTimer = setInterval(() => {
+          strobeOn = !strobeOn;
+          document.body.style.backgroundColor = strobeOn ? '#7f1d1d' : '';
+        }, 160);
+        notify('Visual SOS strobe active (Tap again to stop)');
+      });
+
+      // ====================================================================
+      // PIN MODAL & COVER SCREEN
+      // ====================================================================
+      document.getElementById('openCoverBtn').addEventListener('click', () => {
+        document.getElementById('coverScreen').classList.add('active');
+      });
+      document.getElementById('closeCoverBtn').addEventListener('click', () => {
+        document.getElementById('coverScreen').classList.remove('active');
+      });
+
+      const pinModal = document.getElementById('pinModal');
+      const pinDots = document.querySelectorAll('#pinDots .p-dot');
+      const pinLabel = document.getElementById('pinStatusLabel');
+      let pinBuf = '';
+      let settingNewPin = false;
+
+      function getSavedPin() { return Store.read('vg_audio_pin_v1', '1234'); }
+      function syncPinDots() { pinDots.forEach((d, idx) => d.classList.toggle('on', idx < pinBuf.length)); }
+
+      document.getElementById('openPinBtn').addEventListener('click', () => {
+        pinBuf = '';
+        settingNewPin = false;
+        pinLabel.textContent = `Enter 4-Digit PIN (${getSavedPin() === '1234' ? 'Default: 1234' : 'Custom PIN'})`;
+        syncPinDots();
+        pinModal.classList.add('active');
+      });
+
+      document.getElementById('pinKeypad').addEventListener('click', (e) => {
+        const b = e.target.closest('.k-btn');
+        if (!b) return;
+        const k = b.dataset.key;
+        if (k === 'clr') { pinBuf = ''; syncPinDots(); return; }
+        if (k === 'new') {
+          settingNewPin = !settingNewPin;
+          pinBuf = '';
+          syncPinDots();
+          pinLabel.textContent = settingNewPin ? 'Type NEW 4-Digit PIN' : 'Enter 4-Digit PIN';
+          return;
+        }
+        if (pinBuf.length < 4) {
+          pinBuf += k;
+          syncPinDots();
+        }
+        if (pinBuf.length === 4) {
+          setTimeout(() => {
+            if (settingNewPin) {
+              Store.write('vg_audio_pin_v1', pinBuf);
+              settingNewPin = false;
+              pinBuf = '';
+              syncPinDots();
+              pinLabel.textContent = 'New PIN Saved. Enter PIN to unlock.';
+              notify('New 4-digit PIN saved');
+            } else if (pinBuf === getSavedPin()) {
+              pinBuf = '';
+              syncPinDots();
+              pinModal.classList.remove('active');
+              notify('Console unlocked');
+            } else {
+              pinBuf = '';
+              syncPinDots();
+              pinLabel.textContent = 'Wrong PIN — Try again (Default: 1234)';
+            }
+          }, 120);
+        }
+      });
+
+      window.addEventListener('resize', resizeAndDrawTopoMap);
+      resizeAndDrawTopoMap();
+    })();
+  </script>
+</body>
+</html>
